@@ -1,0 +1,1067 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.081
+ },
+ {
+  "word": "scruffy",
+  "start": 0.121,
+  "end": 0.443
+ },
+ {
+  "word": "little",
+  "start": 0.483,
+  "end": 0.766
+ },
+ {
+  "word": "dog",
+  "start": 0.806,
+  "end": 0.967
+ },
+ {
+  "word": "rode",
+  "start": 1.007,
+  "end": 1.209
+ },
+ {
+  "word": "America's",
+  "start": 1.249,
+  "end": 1.652
+ },
+ {
+  "word": "mail",
+  "start": 1.692,
+  "end": 1.894
+ },
+ {
+  "word": "trains",
+  "start": 1.934,
+  "end": 2.216
+ },
+ {
+  "word": "for",
+  "start": 2.256,
+  "end": 2.417
+ },
+ {
+  "word": "nine",
+  "start": 2.457,
+  "end": 2.659
+ },
+ {
+  "word": "years,",
+  "start": 2.699,
+  "end": 2.981
+ },
+ {
+  "word": "wearing",
+  "start": 3.021,
+  "end": 3.344
+ },
+ {
+  "word": "hundreds",
+  "start": 3.384,
+  "end": 3.747
+ },
+ {
+  "word": "of",
+  "start": 3.787,
+  "end": 3.908
+ },
+ {
+  "word": "medals.",
+  "start": 3.948,
+  "end": 4.271
+ },
+ {
+  "word": "In",
+  "start": 4.271,
+  "end": 4.39
+ },
+ {
+  "word": "eighteen",
+  "start": 4.43,
+  "end": 4.79
+ },
+ {
+  "word": "eighty-eight,",
+  "start": 4.83,
+  "end": 5.389
+ },
+ {
+  "word": "terrier-mix",
+  "start": 5.429,
+  "end": 5.909
+ },
+ {
+  "word": "Owney",
+  "start": 5.949,
+  "end": 6.189
+ },
+ {
+  "word": "followed",
+  "start": 6.229,
+  "end": 6.588
+ },
+ {
+  "word": "his",
+  "start": 6.628,
+  "end": 6.788
+ },
+ {
+  "word": "postal-clerk",
+  "start": 6.828,
+  "end": 7.348
+ },
+ {
+  "word": "owner",
+  "start": 7.388,
+  "end": 7.627
+ },
+ {
+  "word": "to",
+  "start": 7.667,
+  "end": 7.787
+ },
+ {
+  "word": "work",
+  "start": 7.827,
+  "end": 8.027
+ },
+ {
+  "word": "in",
+  "start": 8.067,
+  "end": 8.187
+ },
+ {
+  "word": "Albany,",
+  "start": 8.227,
+  "end": 8.546
+ },
+ {
+  "word": "New",
+  "start": 8.586,
+  "end": 8.746
+ },
+ {
+  "word": "York.",
+  "start": 8.786,
+  "end": 9.026
+ },
+ {
+  "word": "When",
+  "start": 9.026,
+  "end": 9.219
+ },
+ {
+  "word": "his",
+  "start": 9.259,
+  "end": 9.413
+ },
+ {
+  "word": "owner",
+  "start": 9.453,
+  "end": 9.684
+ },
+ {
+  "word": "moved",
+  "start": 9.724,
+  "end": 9.955
+ },
+ {
+  "word": "away,",
+  "start": 9.995,
+  "end": 10.226
+ },
+ {
+  "word": "Owney",
+  "start": 10.266,
+  "end": 10.497
+ },
+ {
+  "word": "stayed,",
+  "start": 10.537,
+  "end": 10.845
+ },
+ {
+  "word": "sleeping",
+  "start": 10.885,
+  "end": 11.231
+ },
+ {
+  "word": "happily",
+  "start": 11.271,
+  "end": 11.579
+ },
+ {
+  "word": "on",
+  "start": 11.619,
+  "end": 11.735
+ },
+ {
+  "word": "the",
+  "start": 11.775,
+  "end": 11.929
+ },
+ {
+  "word": "mailbags.",
+  "start": 11.969,
+  "end": 12.354
+ },
+ {
+  "word": "When",
+  "start": 12.354,
+  "end": 12.565
+ },
+ {
+  "word": "the",
+  "start": 12.605,
+  "end": 12.774
+ },
+ {
+  "word": "bags",
+  "start": 12.814,
+  "end": 13.025
+ },
+ {
+  "word": "rolled",
+  "start": 13.065,
+  "end": 13.361
+ },
+ {
+  "word": "to",
+  "start": 13.401,
+  "end": 13.527
+ },
+ {
+  "word": "a",
+  "start": 13.567,
+  "end": 13.652
+ },
+ {
+  "word": "wagon,",
+  "start": 13.692,
+  "end": 13.987
+ },
+ {
+  "word": "then",
+  "start": 14.027,
+  "end": 14.238
+ },
+ {
+  "word": "a",
+  "start": 14.278,
+  "end": 14.363
+ },
+ {
+  "word": "train,",
+  "start": 14.403,
+  "end": 14.698
+ },
+ {
+  "word": "Owney",
+  "start": 14.738,
+  "end": 14.991
+ },
+ {
+  "word": "went",
+  "start": 15.031,
+  "end": 15.242
+ },
+ {
+  "word": "too.",
+  "start": 15.282,
+  "end": 15.493
+ },
+ {
+  "word": "Railway",
+  "start": 15.493,
+  "end": 15.811
+ },
+ {
+  "word": "mail",
+  "start": 15.851,
+  "end": 16.05
+ },
+ {
+  "word": "clerks",
+  "start": 16.09,
+  "end": 16.368
+ },
+ {
+  "word": "adopted",
+  "start": 16.408,
+  "end": 16.725
+ },
+ {
+  "word": "him",
+  "start": 16.765,
+  "end": 16.924
+ },
+ {
+  "word": "as",
+  "start": 16.964,
+  "end": 17.083
+ },
+ {
+  "word": "their",
+  "start": 17.123,
+  "end": 17.361
+ },
+ {
+  "word": "mascot",
+  "start": 17.401,
+  "end": 17.679
+ },
+ {
+  "word": "and",
+  "start": 17.719,
+  "end": 17.878
+ },
+ {
+  "word": "good-luck",
+  "start": 17.918,
+  "end": 18.315
+ },
+ {
+  "word": "charm.",
+  "start": 18.355,
+  "end": 18.633
+ },
+ {
+  "word": "No",
+  "start": 18.633,
+  "end": 18.811
+ },
+ {
+  "word": "train",
+  "start": 18.851,
+  "end": 19.206
+ },
+ {
+  "word": "he",
+  "start": 19.246,
+  "end": 19.423
+ },
+ {
+  "word": "rode",
+  "start": 19.463,
+  "end": 19.759
+ },
+ {
+  "word": "ever",
+  "start": 19.799,
+  "end": 20.095
+ },
+ {
+  "word": "wrecked.",
+  "start": 20.135,
+  "end": 20.668
+ },
+ {
+  "word": "At",
+  "start": 20.668,
+  "end": 20.8
+ },
+ {
+  "word": "every",
+  "start": 20.84,
+  "end": 21.104
+ },
+ {
+  "word": "stop,",
+  "start": 21.144,
+  "end": 21.409
+ },
+ {
+  "word": "clerks",
+  "start": 21.449,
+  "end": 21.757
+ },
+ {
+  "word": "clipped",
+  "start": 21.797,
+  "end": 22.149
+ },
+ {
+  "word": "tags",
+  "start": 22.189,
+  "end": 22.409
+ },
+ {
+  "word": "and",
+  "start": 22.449,
+  "end": 22.625
+ },
+ {
+  "word": "medals",
+  "start": 22.665,
+  "end": 22.973
+ },
+ {
+  "word": "to",
+  "start": 23.013,
+  "end": 23.145
+ },
+ {
+  "word": "his",
+  "start": 23.185,
+  "end": 23.362
+ },
+ {
+  "word": "collar.",
+  "start": 23.402,
+  "end": 23.754
+ },
+ {
+  "word": "Soon",
+  "start": 23.754,
+  "end": 23.947
+ },
+ {
+  "word": "he",
+  "start": 23.987,
+  "end": 24.103
+ },
+ {
+  "word": "jingled",
+  "start": 24.143,
+  "end": 24.452
+ },
+ {
+  "word": "like",
+  "start": 24.492,
+  "end": 24.686
+ },
+ {
+  "word": "sleigh",
+  "start": 24.726,
+  "end": 24.996
+ },
+ {
+  "word": "bells,",
+  "start": 25.036,
+  "end": 25.307
+ },
+ {
+  "word": "so",
+  "start": 25.347,
+  "end": 25.463
+ },
+ {
+  "word": "the",
+  "start": 25.503,
+  "end": 25.657
+ },
+ {
+  "word": "Postmaster",
+  "start": 25.697,
+  "end": 26.123
+ },
+ {
+  "word": "General",
+  "start": 26.163,
+  "end": 26.472
+ },
+ {
+  "word": "gave",
+  "start": 26.512,
+  "end": 26.705
+ },
+ {
+  "word": "him",
+  "start": 26.745,
+  "end": 26.9
+ },
+ {
+  "word": "a",
+  "start": 26.94,
+  "end": 27.017
+ },
+ {
+  "word": "harness.",
+  "start": 27.057,
+  "end": 27.405
+ },
+ {
+  "word": "Luckily,",
+  "start": 27.405,
+  "end": 27.808
+ },
+ {
+  "word": "Owney",
+  "start": 27.848,
+  "end": 28.116
+ },
+ {
+  "word": "always",
+  "start": 28.156,
+  "end": 28.469
+ },
+ {
+  "word": "found",
+  "start": 28.509,
+  "end": 28.778
+ },
+ {
+  "word": "the",
+  "start": 28.818,
+  "end": 28.997
+ },
+ {
+  "word": "mail.",
+  "start": 29.037,
+  "end": 29.306
+ },
+ {
+  "word": "Unluckily,",
+  "start": 29.306,
+  "end": 29.84
+ },
+ {
+  "word": "the",
+  "start": 29.88,
+  "end": 30.074
+ },
+ {
+  "word": "mail",
+  "start": 30.114,
+  "end": 30.357
+ },
+ {
+  "word": "never",
+  "start": 30.397,
+  "end": 30.688
+ },
+ {
+  "word": "stayed",
+  "start": 30.728,
+  "end": 31.068
+ },
+ {
+  "word": "still.",
+  "start": 31.108,
+  "end": 31.448
+ },
+ {
+  "word": "Like",
+  "start": 31.448,
+  "end": 31.651
+ },
+ {
+  "word": "napping",
+  "start": 31.691,
+  "end": 32.015
+ },
+ {
+  "word": "on",
+  "start": 32.055,
+  "end": 32.176
+ },
+ {
+  "word": "a",
+  "start": 32.216,
+  "end": 32.297
+ },
+ {
+  "word": "suitcase,",
+  "start": 32.337,
+  "end": 32.742
+ },
+ {
+  "word": "then",
+  "start": 32.782,
+  "end": 32.985
+ },
+ {
+  "word": "waking",
+  "start": 33.025,
+  "end": 33.308
+ },
+ {
+  "word": "in",
+  "start": 33.348,
+  "end": 33.47
+ },
+ {
+  "word": "a",
+  "start": 33.51,
+  "end": 33.591
+ },
+ {
+  "word": "new",
+  "start": 33.631,
+  "end": 33.793
+ },
+ {
+  "word": "city",
+  "start": 33.833,
+  "end": 34.035
+ },
+ {
+  "word": "every",
+  "start": 34.075,
+  "end": 34.318
+ },
+ {
+  "word": "morning.",
+  "start": 34.358,
+  "end": 34.723
+ },
+ {
+  "word": "He",
+  "start": 34.723,
+  "end": 34.842
+ },
+ {
+  "word": "rode",
+  "start": 34.882,
+  "end": 35.08
+ },
+ {
+  "word": "over",
+  "start": 35.12,
+  "end": 35.318
+ },
+ {
+  "word": "one",
+  "start": 35.358,
+  "end": 35.517
+ },
+ {
+  "word": "hundred",
+  "start": 35.557,
+  "end": 35.874
+ },
+ {
+  "word": "forty",
+  "start": 35.914,
+  "end": 36.152
+ },
+ {
+  "word": "thousand",
+  "start": 36.192,
+  "end": 36.549
+ },
+ {
+  "word": "miles,",
+  "start": 36.589,
+  "end": 36.867
+ },
+ {
+  "word": "guarding",
+  "start": 36.907,
+  "end": 37.264
+ },
+ {
+  "word": "bags",
+  "start": 37.304,
+  "end": 37.503
+ },
+ {
+  "word": "like",
+  "start": 37.543,
+  "end": 37.741
+ },
+ {
+  "word": "his",
+  "start": 37.781,
+  "end": 37.94
+ },
+ {
+  "word": "own",
+  "start": 37.98,
+  "end": 38.138
+ },
+ {
+  "word": "puppies.",
+  "start": 38.178,
+  "end": 38.535
+ },
+ {
+  "word": "In",
+  "start": 38.535,
+  "end": 38.665
+ },
+ {
+  "word": "eighteen",
+  "start": 38.705,
+  "end": 39.095
+ },
+ {
+  "word": "ninety-five,",
+  "start": 39.135,
+  "end": 39.697
+ },
+ {
+  "word": "Tacoma",
+  "start": 39.737,
+  "end": 40.04
+ },
+ {
+  "word": "sent",
+  "start": 40.08,
+  "end": 40.296
+ },
+ {
+  "word": "him",
+  "start": 40.336,
+  "end": 40.509
+ },
+ {
+  "word": "around",
+  "start": 40.549,
+  "end": 40.852
+ },
+ {
+  "word": "the",
+  "start": 40.892,
+  "end": 41.065
+ },
+ {
+  "word": "world",
+  "start": 41.105,
+  "end": 41.365
+ },
+ {
+  "word": "by",
+  "start": 41.405,
+  "end": 41.535
+ },
+ {
+  "word": "steamship",
+  "start": 41.575,
+  "end": 42.008
+ },
+ {
+  "word": "and",
+  "start": 42.048,
+  "end": 42.221
+ },
+ {
+  "word": "train.",
+  "start": 42.261,
+  "end": 42.564
+ },
+ {
+  "word": "Through",
+  "start": 42.564,
+  "end": 42.893
+ },
+ {
+  "word": "Asia",
+  "start": 42.933,
+  "end": 43.139
+ },
+ {
+  "word": "and",
+  "start": 43.179,
+  "end": 43.343
+ },
+ {
+  "word": "across",
+  "start": 43.383,
+  "end": 43.672
+ },
+ {
+  "word": "Europe,",
+  "start": 43.712,
+  "end": 44.041
+ },
+ {
+  "word": "four",
+  "start": 44.081,
+  "end": 44.287
+ },
+ {
+  "word": "months",
+  "start": 44.327,
+  "end": 44.615
+ },
+ {
+  "word": "later",
+  "start": 44.655,
+  "end": 44.902
+ },
+ {
+  "word": "he",
+  "start": 44.942,
+  "end": 45.065
+ },
+ {
+  "word": "trotted",
+  "start": 45.105,
+  "end": 45.435
+ },
+ {
+  "word": "home",
+  "start": 45.475,
+  "end": 45.68
+ },
+ {
+  "word": "a",
+  "start": 45.72,
+  "end": 45.803
+ },
+ {
+  "word": "celebrity.",
+  "start": 45.843,
+  "end": 46.296
+ },
+ {
+  "word": "Owney",
+  "start": 46.296,
+  "end": 46.537
+ },
+ {
+  "word": "died",
+  "start": 46.577,
+  "end": 46.777
+ },
+ {
+  "word": "in",
+  "start": 46.817,
+  "end": 46.938
+ },
+ {
+  "word": "eighteen",
+  "start": 46.978,
+  "end": 47.339
+ },
+ {
+  "word": "ninety-seven;",
+  "start": 47.379,
+  "end": 47.942
+ },
+ {
+  "word": "the",
+  "start": 47.982,
+  "end": 48.142
+ },
+ {
+  "word": "clerks",
+  "start": 48.182,
+  "end": 48.463
+ },
+ {
+  "word": "who",
+  "start": 48.503,
+  "end": 48.664
+ },
+ {
+  "word": "loved",
+  "start": 48.704,
+  "end": 48.945
+ },
+ {
+  "word": "him",
+  "start": 48.985,
+  "end": 49.146
+ },
+ {
+  "word": "paid",
+  "start": 49.186,
+  "end": 49.386
+ },
+ {
+  "word": "to",
+  "start": 49.426,
+  "end": 49.547
+ },
+ {
+  "word": "preserve",
+  "start": 49.587,
+  "end": 49.948
+ },
+ {
+  "word": "him.",
+  "start": 49.988,
+  "end": 50.189
+ },
+ {
+  "word": "Today,",
+  "start": 50.189,
+  "end": 50.468
+ },
+ {
+  "word": "at",
+  "start": 50.508,
+  "end": 50.627
+ },
+ {
+  "word": "the",
+  "start": 50.667,
+  "end": 50.826
+ },
+ {
+  "word": "Smithsonian's",
+  "start": 50.866,
+  "end": 51.423
+ },
+ {
+  "word": "National",
+  "start": 51.463,
+  "end": 51.821
+ },
+ {
+  "word": "Postal",
+  "start": 51.861,
+  "end": 52.14
+ },
+ {
+  "word": "Museum,",
+  "start": 52.18,
+  "end": 52.498
+ },
+ {
+  "word": "he",
+  "start": 52.538,
+  "end": 52.657
+ },
+ {
+  "word": "still",
+  "start": 52.697,
+  "end": 52.936
+ },
+ {
+  "word": "wears",
+  "start": 52.976,
+  "end": 53.215
+ },
+ {
+  "word": "his",
+  "start": 53.255,
+  "end": 53.414
+ },
+ {
+  "word": "tags",
+  "start": 53.454,
+  "end": 53.653
+ },
+ {
+  "word": "beside",
+  "start": 53.693,
+  "end": 53.971
+ },
+ {
+  "word": "a",
+  "start": 54.011,
+  "end": 54.091
+ },
+ {
+  "word": "mail",
+  "start": 54.131,
+  "end": 54.33
+ },
+ {
+  "word": "train.",
+  "start": 54.37,
+  "end": 54.648
+ },
+ {
+  "word": "America",
+  "start": 54.648,
+  "end": 54.97
+ },
+ {
+  "word": "even",
+  "start": 55.01,
+  "end": 55.212
+ },
+ {
+  "word": "put",
+  "start": 55.252,
+  "end": 55.413
+ },
+ {
+  "word": "him",
+  "start": 55.453,
+  "end": 55.614
+ },
+ {
+  "word": "on",
+  "start": 55.654,
+  "end": 55.775
+ },
+ {
+  "word": "a",
+  "start": 55.815,
+  "end": 55.895
+ },
+ {
+  "word": "postage",
+  "start": 55.935,
+  "end": 56.257
+ },
+ {
+  "word": "stamp",
+  "start": 56.297,
+  "end": 56.539
+ },
+ {
+  "word": "in",
+  "start": 56.579,
+  "end": 56.7
+ },
+ {
+  "word": "twenty",
+  "start": 56.74,
+  "end": 57.022
+ },
+ {
+  "word": "eleven.",
+  "start": 57.062,
+  "end": 57.384
+ },
+ {
+  "word": "The",
+  "start": 57.384,
+  "end": 57.559
+ },
+ {
+  "word": "dog",
+  "start": 57.599,
+  "end": 57.775
+ },
+ {
+  "word": "who",
+  "start": 57.815,
+  "end": 57.99
+ },
+ {
+  "word": "followed",
+  "start": 58.03,
+  "end": 58.425
+ },
+ {
+  "word": "the",
+  "start": 58.465,
+  "end": 58.64
+ },
+ {
+  "word": "mail",
+  "start": 58.68,
+  "end": 58.899
+ },
+ {
+  "word": "became",
+  "start": 58.939,
+  "end": 59.246
+ },
+ {
+  "word": "special",
+  "start": 59.286,
+  "end": 59.637
+ },
+ {
+  "word": "delivery,",
+  "start": 59.677,
+  "end": 60.115
+ },
+ {
+  "word": "forever.",
+  "start": 60.155,
+  "end": 60.55
+ }
+]
